@@ -1,10 +1,29 @@
-# Squad: ignore runtime state (logs, inbox, sessions)
-# Note: .squad/casting/* is identity and MUST be committed to main, not ignored
-.squad/orchestration-log/
-.squad/log/
-.squad/decisions/inbox/
-.squad/sessions/
-.squad/.scratch/
-.squad/.cache/
-# Squad: SubSquad activation file (local to this machine)
-.squad-workstream
+# Local Squad workspace and generated client files
+/.squad/
+/.squad-workstream
+/.codex/config.toml
+/.codex/agents/squad.toml
+/.copilot/mcp-config.json
+/.github/agents/squad.agent.md
+/.mcp.json
+/AGENTS.md
+/.gitattributes
+/.github/skills/agent-collaboration
+/.github/skills/coordinator-init-mode
+/.github/skills/coordinator-response-mode
+/.github/skills/coordinator-source-of-truth
+/.github/skills/cross-squad
+/.github/skills/cross-squad-communication
+/.github/skills/error-recovery
+/.github/skills/git-workflow
+/.github/skills/iterative-retrieval
+/.github/skills/reflect
+/.github/skills/reviewer-protocol
+/.github/skills/secret-handling
+/.github/skills/session-recovery
+/.github/skills/squad
+/.github/skills/squad-conventions
+/.github/skills/squad-help
+/.github/skills/squad-version-check
+/.github/skills/test-discipline
+/.github/skills/tiered-memory
